@@ -1,0 +1,13 @@
+requests
+openai-whisper
+pyttsx3
+SpeechRecognition
+customtkinter
+opencv-python
+psutil
+pyautogui
+pillow
+python-dotenv
+numpy
+pyaudio
+pytesseract
